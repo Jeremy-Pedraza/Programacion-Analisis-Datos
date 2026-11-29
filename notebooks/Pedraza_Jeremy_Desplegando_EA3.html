@@ -7846,6 +7846,7 @@ a.anchor-link {
     <span class="n">RAIZ</span> <span class="o">=</span> <span class="n">Path</span><span class="o">.</span><span class="n">cwd</span><span class="p">()</span> <span class="o">/</span> <span class="s1">'Programacion-Analisis-Datos'</span>
 <span class="n">os</span><span class="o">.</span><span class="n">chdir</span><span class="p">(</span><span class="n">RAIZ</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="s1">'Raíz del proyecto:'</span><span class="p">,</span> <span class="n">RAIZ</span><span class="p">)</span>
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">RAIZ</span> <span class="o">/</span> <span class="s1">'src'</span><span class="p">))</span>  <span class="c1"># Colab: editable install no recarga el kernel; forzamos src en la ruta</span>
 </pre></div>
 </div>
 </div>
@@ -7858,7 +7859,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Raíz del proyecto: C:\Users\Desarrollador\AppData\Local\Temp\claude\f2e751d665dc1502\96d621c8-25e2-4004-af79-f64fdf40813c\scratchpad\ev3\repo
+<pre>Raíz del proyecto: C:\Users\DESARR~1\AppData\Local\Temp\claude\f2e751d665dc1502\96d621c8-25e2-4004-af79-f64fdf40813c\scratchpad\ev3\repo
 </pre>
 </div>
 </div>
@@ -7929,42 +7930,44 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>*   f0bcc8a Merge: develop -&gt; main (deliverables EA3: cuaderno ejecutado, PDF y HTML)
+<pre>*   7d456de Merge: integra origin/main (3ca12bc) en main final EA3
 |\  
-| * ddcb67a docs(ea3): cuaderno ejecutado, informe en PDF y exportaciÃ³n HTML
-* | 0658999 Merge: develop -&gt; main (release v2.0.0)
-|\| 
-| *   8e94da3 Merge: docs/informe-ea3 -&gt; develop
+| *   3ca12bc Merge branch 'main' of github-iudigital.com:Jeremy-Pedraza/Programacion-Analisis-Datos
 | |\  
-| | * 3b3c3b6 docs(ea3): informe, guÃ­a de despliegue, cuaderno y README de la EA3
-| * | 049e0b0 Merge: feature/deploy-render -&gt; develop
-| |\| 
-| | * 4b4e8a2 ci(cd): despliegue continuo de la app web en Render (Docker + Deploy Hook)
-| * | f423484 Merge: feature/webapp-fastapi -&gt; develop
-|/| | 
+| * | fd33f24 rubrica update
+* | |   dd670be Merge: develop -&gt; main (capturas Render e informe final EA3)
+|\ \ \  
+| |_|/  
+|/| |   
+| * | 454ea82 docs(ea3): capturas del despliegue en Render e informe final
+* | | f0bcc8a Merge: develop -&gt; main (deliverables EA3: cuaderno ejecutado, PDF y HTML)
+|\| | 
+| * | ddcb67a docs(ea3): cuaderno ejecutado, informe en PDF y exportaciÃ³n HTML
+* | | 0658999 Merge: develop -&gt; main (release v2.0.0)
+|\| | 
+| * |   8e94da3 Merge: docs/informe-ea3 -&gt; develop
+| |\ \  
+| | * | 3b3c3b6 docs(ea3): informe, guÃ­a de despliegue, cuaderno y README de la EA3
+| * | | 049e0b0 Merge: feature/deploy-render -&gt; develop
+| |\| | 
+| | * | 4b4e8a2 ci(cd): despliegue continuo de la app web en Render (Docker + Deploy Hook)
+| * | | f423484 Merge: feature/webapp-fastapi -&gt; develop
+|/| | | 
+| |/ /  
+| * / 4a8edb4 feat(web): aplicaciÃ³n web FastAPI con API REST y tablero desplegable
+|/ /  
+* |   919cc52 Merge pull request #3 from Jeremy-Pedraza/docs/informe-final
+|\ \  
+| * | 9f0885b docs(informe): cifras finales, PR fusionados y captura del sitio publicado
+|/ /  
+* |   5a0bfc3 Merge pull request #2 from Jeremy-Pedraza/develop
+|\ \  
 | |/  
-| * 4a8edb4 feat(web): aplicaciÃ³n web FastAPI con API REST y tablero desplegable
-|/  
-*   919cc52 Merge pull request #3 from Jeremy-Pedraza/docs/informe-final
-|\  
-| * 9f0885b docs(informe): cifras finales, PR fusionados y captura del sitio publicado
-|/  
-*   5a0bfc3 Merge pull request #2 from Jeremy-Pedraza/develop
-|\  
+|/|   
 | *   9fa04fb Merge pull request #1 from Jeremy-Pedraza/docs/notebook-ea2
 | |\  
 | | * c11640e docs(informe): informe EA2 en PDF/DOCX, figuras y scripts de generaciÃ³n
 | | * 2e97db4 ci: ejecutar integraciÃ³n continua tambiÃ©n en ramas docs/**
-| | * bf49ab2 docs: URLs reales del repositorio en README y notebook
-| | *   35f6ffe Merge branch 'develop' into docs/notebook-ea2
-| | |\  
-| | |/  
-| |/|   
-| * |   5b7119c Merge branch 'fix/contraste-encabezado' into develop
-| |\ \  
-| | * | 6419657 fix(reporte): contraste del encabezado en modo oscuro
-| |/ /  
-| | * c39bc8f docs(changelog): registrar la versiÃ³n 1.0.0
 
 </pre>
 </div>
@@ -8062,7 +8065,7 @@ v2.0.0
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-green-fg">.</span><span class="ansi-yellow-fg">                                    [100%]</span>
 <span class="ansi-yellow-fg">============================== warnings summary ===============================</span>
-..\..\..\..\..\..\..\..\..\..\DESARR~1\AppData\Local\Temp\claude\f2e751d665dc1502\96d621c8-25e2-4004-af79-f64fdf40813c\scratchpad\venv\lib\site-packages\fastapi\testclient.py:1
+..\..\venv\lib\site-packages\fastapi\testclient.py:1
   C:\Users\DESARR~1\AppData\Local\Temp\claude\f2e751d665dc1502\96d621c8-25e2-4004-af79-f64fdf40813c\scratchpad\venv\lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
     from starlette.testclient import TestClient as TestClient  # noqa
 
@@ -8083,7 +8086,7 @@ src\ml_scraper\utils.py            27      0   100%
 src\ml_scraper\web.py              56      0   100%
 -------------------------------------------------------------
 TOTAL                             295     16    95%
-<span class="ansi-green-fg">37 passed</span>, <span class="ansi-yellow-intense-fg ansi-bold">1 warning</span><span class="ansi-yellow-fg"> in 11.79s</span>
+<span class="ansi-green-fg">37 passed</span>, <span class="ansi-yellow-intense-fg ansi-bold">1 warning</span><span class="ansi-yellow-fg"> in 10.86s</span>
 
 RUFF:
 </pre>
@@ -8851,7 +8854,7 @@ services:
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Producción /health -&gt; {'status': 'ok', 'version': '2.0.0', 'entorno': 'production', 'modo_datos': 'snapshot', 'commit': '3ca12bc'}
+<pre>Producción /health -&gt; {'status': 'ok', 'version': '2.0.0', 'entorno': 'production', 'modo_datos': 'snapshot', 'commit': '7d456de'}
 </pre>
 </div>
 </div>
