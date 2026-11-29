@@ -1,0 +1,103 @@
+S35 - Evidencia de aprendizaje 2. Optimizando la productividad en el mundo del software
+Fecha de entrega 10 de nov a las 23:59 Puntos 100 Entregando una URL de página web o una carga de archivo Disponible 7 de oct en 0:00 - 10 de nov en 23:59
+Esta tarea fue bloqueada 10 de nov en 23:59.
+Evidencia de aprendizaje 2 . Optimizando la productividad en el mundo del software
+ 
+Si ya estudiaste todos los contenidos de esta segunda unidad y consultaste los recursos propuestos, es momento para realizar la Evidencia de aprendizaje 2 del curso. A continuación, te presentamos el objetivo y las instrucciones de la actividad.
+
+
+Objetivo
+Aplicar la metodología control de versionamiento en Github mediante DevOps.
+
+ 
+
+Instrucciones
+Esta evidencia es una continuación de la que se realizó en la Unidad 1. Tener en cuenta que también se encuentra ligada a la Unidad 3 y a la del cierre del curso.
+
+Retoma los contenidos temáticos de la Unidad 2 y el material de apoyo.
+
+Presenta la evidencia de aprendizaje de manera individual.
+
+Continuando con la Evidencia de aprendizaje 1, realiza un proceso de desarrollo de un proyecto utilizando Git y GitHub para la gestión de versiones y la implementación de un flujo de trabajo DevOps con automatización y despliegue continuo.
+
+Redacta un informe que describa el proceso realizado con los siguientes elementos:
+
+Portada.
+
+Introducción.
+
+Retoma la descripción de la página y artículo analizado en la Evidencia de aprendizaje 1.
+
+Descripción del tema de interés que deseas desarrollar en la evidencia de aprendizaje de la Unidad 2.
+
+Objetivos: formula los objetivos a partir de lo siguiente. Imagina que eres parte de un equipo de desarrollo donde tienes tu proyecto de software; utiliza Git y GitHub para el control de versiones, y establece un pipeline de CI/CD con GitHub Actions que integre pruebas automatizadas y despliegue continuo. El proyecto debes documentarlo y presentarlo en un repositorio de GitHub, con una explicación detallada del flujo de trabajo DevOps implementado.
+
+Metodología empleada de Scraping.
+
+Resultados y conclusiones.
+
+Bibliografía (Normas APA).
+
+Además del documento, debes anexar el código fuente o descripción detallada de la implementación de la solución.
+
+ 
+
+Cómo entregar la actividad
+Guarda los documentos en  PDF con la siguiente nomenclatura:
+
+Apellido_Nombre del estudiante del jupyter notebook
+
+ 
+
+Finalmente, haz clic en el botón Cargar Tarea, sube tu archivo y presiona el botón Enviar para remitirlo a tu asesor con el fin de que lo evalúe y retroalimente.
+
+ 
+A continuación, se presentan los criterios que se tendrán en cuenta para evaluar la actividad de aprendizaje que te permitirá retroalimentar los conocimientos de esta unidad.
+
+2%
+ 
+Rúbrica
+Evidencia de aprendizaje 2. Optimizando la productividad en el mundo del software
+Evidencia de aprendizaje 2. Optimizando la productividad en el mundo del software
+Criterios	Calificaciones	Pts
+Este criterio depende de una competencia de aprendizajeUso de Git y GitHub.
+35 pts
+Utiliza Git y GitHub de manera efectiva. Realiza correctamente todos los pasos requeridos, incluyendo la creación de un repositorio, la realización de commits con mensajes claros y descriptivos, el uso de ramas, la fusión de ramas, y el manejo de pull requests.
+15 pts
+Utiliza Git y GitHub de manera aceptable, pero no ha completado todas las acciones necesarias o ha tenido algunos errores. Crea el repositorio y realiza commits, pero podría mejorar el uso de ramas y pull requests.
+5 pts
+Realiza un esfuerzo básico para utilizar Git y GitHub, pero de manera muy limitada.  Crea el repositorio y realiza algunos commits, pero no utiliza funcionalidades avanzadas como ramas o pull requests.
+0 pts
+No utiliza Git ni GitHub o realiza acciones mínimas que no cumplen con los requisitos establecidos. No hay evidencia de uso efectivo de la plataforma.
+35 pts
+Este criterio depende de una competencia de aprendizajeDocumentación y explicación del proyecto.
+25 pts
+La documentación y explicación del proyecto es clara, completa y organizada. Incluye todos los aspectos relevantes del proyecto, proporcionando detalles técnicos y conceptuales. La documentación está bien estructurada, con un formato adecuado y explicaciones comprensibles. La presentación o explicación oral es coherente y demuestra un sólido entendimiento del proyecto.
+10 pts
+La documentación del proyecto es aceptable, pero podría mejorarse en ciertos aspectos. Incluye la mayoría de los elementos requeridos, aunque algunas secciones pueden ser superficiales o carecer de claridad. La explicación es comprensible, pero no totalmente detallada, y puede presentar algunas lagunas o incoherencias menores.
+5 pts
+La documentación es limitada y carece de detalle en varios aspectos importantes del proyecto. Algunas secciones requeridas están incompletas o son muy superficiales. La explicación del proyecto es confusa o incompleta, lo que dificulta la comprensión del mismo.
+0 pts
+No hay documentación o la documentación presentada es extremadamente mínima y no proporciona ninguna información útil sobre el proyecto. La explicación es insuficiente o inexistente, y no demuestra comprensión del proyecto.
+25 pts
+Este criterio depende de una competencia de aprendizajeIntegración y despliegue.
+25 pts
+Realiza la integración y despliegue de manera completa y efectiva. Todo el sistema está integrado correctamente, sin errores, y el proyecto ha sido desplegado en un entorno adecuado (servidor, nube, entre otros). El despliegue es estable, accesible, y funciona según lo previsto.
+10 pts
+Realiza la integración y despliegue del proyecto pero con algunos errores menores o áreas que requieren mejoras. El sistema está desplegado y es accesible, pero puede presentar problemas menores de funcionamiento o configuración.
+5 pts
+Realiza la integración y despliegue del proyecto de manera básica, y con errores significativos o funcionalidades incompletas. El sistema puede no estar completamente accesible o funcionar de manera intermitente, lo que impacta su usabilidad.
+0 pts
+No realizó la integración o el despliegue del proyecto, o el intento es extremadamente mínimo y no funcional. No hay evidencias de que el sistema esté integrado o desplegado correctamente.
+25 pts
+Este criterio depende de una competencia de aprendizajeCalidad de la entrega.
+15 pts
+Presenta los resultados y conclusiones, y anexa el código fuente o descripción detallada de la implementación de la solución. Cumple con las especificaciones de formato y con la citación según las normas APA última versión.
+10 pts
+Presenta los resultados y conclusiones, y anexa el código fuente o descripción detallada de la implementación de la solución. Cumple parcialmente con las especificaciones de formato y con la citación según las normas APA de la última versión.
+5 pts
+Presenta algunos de los resultados y conclusiones, y anexa el código fuente o descripción detallada de la implementación de la solución. No cumple con los criterios solicitados ni con el formato de citación según las normas APA última versión.
+0 pts
+No realiza la entrega.
+15 pts
+Puntos totales: 100
